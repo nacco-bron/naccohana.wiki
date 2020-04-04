@@ -9,7 +9,7 @@
   /Domain
     /Repository
     /Model
-      /ドメインの02
+      /ドメインの01
       /ドメインの02
   /Presentation
     /Form
